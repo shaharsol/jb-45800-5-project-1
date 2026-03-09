@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charts</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@latest/dist/chart.umd.min.js"></script>
+    <script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+    <script src="https://unpkg.com/jspdf-autotable@latest/dist/jspdf.plugin.autotable.min.js"></script>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+    <h1>Charts</h1>
+    <select id="chartMode">
+        <option value="pie">Pie by category</option>
+        <option value="bar">Bar by year/month</option>
+    </select>
+    <div>
+        <canvas id="chartCanvas"></canvas>
+    </div>
+        <div>
+        <button id="csvButton" type="button" >Export CSV</button>
+        <button id="pdfButton" type="button" >Export PDF</button>
+    </div>
+</body>
+
+</html>

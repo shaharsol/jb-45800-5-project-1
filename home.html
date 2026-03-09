@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+    <h1>Home</h1>
+    <form id="userInputMainForm">
+    <select id="category" required>
+        <option value="" disabled selected>Please select category</option>
+        <option value="food">Food</option>
+        <option value="fuel">Fuel</option>
+        <option value="bills">Bills</option>
+        <option value="entertainment">Entertainment</option>
+        <option value="other">Other</option>
+    </select>
+    <input type="text" id="description" placeholder="Description">
+    <input type="number" id="amount" placeholder="Price" required min="1" max="100000">
+    <input type="date" id="date" required>
+    <button id="submitButton" >Submit</button>
+    </form>
+    <table id="expenseTable">
+        <thead>
+            <tr>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Date</th>
+            </tr>
+        </thead>
+        <tbody id="expenseTableBody">
+            <tr><td>No expenses yet!</td></tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

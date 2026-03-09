@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filters</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+    <h1>Filters</h1>
+    <form id="filtersForm">
+        <select id="filterSelect" required>
+            <option value="" selected disabled>Please select a filter option</option>
+            <option value="year">Year</option>
+            <option value="month">Month</option>
+            <option value="day">Day</option>
+            <option value="maxAmount">Max amount</option>
+        </select>
+        <input id="dayFilter" type="date" hidden>
+        <input id="monthFilter" type="month" hidden>
+        <select id="yearFilter" required hidden></select>
+        <input id="maxAmountFilter" type="number" min="1" hidden>
+        <button type="submit">Apply Filter</button>
+    </form>
+    <table>
+        <thead>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Date</th>
+        </thead>
+        <tbody id="filtersTableBody">
+
+        </tbody>
+    </table>
+
+</body>
+
+</html>
