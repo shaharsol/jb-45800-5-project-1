@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="main-title">Expense Manager</h1>
+
+<nav class="navbar">
+    <button onclick="showPage('homePage')">Home</button>
+    <button onclick="showPage('filterPage')">Filters</button>
+    <button onclick="showPage('reportsPage')">Charts & Reports</button>
+    <button onclick="showPage('aboutPage')">About</button>
+</nav>
+
+<div id="homePage" class="page active">
+
+    <h2>Add / Update Expense</h2>
+
+    <form id="expenseForm" onsubmit="addExpense(event)" class="form">
+        <select id="category">
+            <option value="">Select Category</option>
+            <option>Food</option>
+            <option>Fuel</option>
+            <option>Entertainment</option>
+            <option>Bills</option>
+            <option>Other</option>
+        </select>
+
+        <input type="text" id="description" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+        <input type="date" id="date">
+
+        <button type="submit">Save</button>
+    </form>
+
+    <h3>Expenses List</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="homeTable"></tbody>
+    </table>
+
+</div>
+
+<div id="filterPage" class="page">
+
+    <h2>Filters</h2>
+
+    <div class="filter-box">
+        <input type="number" id="filterYear" placeholder="Year">
+        <input type="number" id="filterMonth" placeholder="Month">
+        <input type="number" id="filterDay" placeholder="Day">
+        <input type="number" id="maxAmount" placeholder="Max Amount">
+        <button onclick="applyFilters()">Apply Filter</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody id="filterTable"></tbody>
+    </table>
+
+</div>
+
+<div id="reportsPage" class="page">
+
+    <h2>Charts & Reports</h2>
+
+    <div class="charts">
+        <canvas id="pieChart"></canvas>
+        <canvas id="barChart"></canvas>
+    </div>
+
+    <div class="report-buttons">
+        <button onclick="downloadCSV()">Download CSV</button>
+        <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+</div>
+
+<div id="aboutPage" class="page">
+    <h2>About</h2>
+    <p>Expense Manager Project</p>
+    <p>Developed by: kamal weshahi</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+<link rel="stylesheet" href="style.css">
+
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 30px;
+    color: #333;
+}
+
+.main-title {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.navbar {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.navbar button {
+    background: white;
+    color: #444;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar button:hover {
+    background: #222;
+    color: white;
+}
+
+.page {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.page.active {
+    display: block;
+}
+
+.form,
+.filter-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form input,
+.form select,
+.filter-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    min-width: 150px;
+}
+
+.form button,
+.filter-box button,
+.report-buttons button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover,
+.filter-box button:hover,
+.report-buttons button:hover {
+    background: #4b5fd1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f4f6ff;
+}
+
+.charts {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+canvas {
+    background: #f9f9ff;
+    padding: 15px;
+    border-radius: 12px;
+    max-width: 450px;
+}
+
+.report-buttons {
+    text-align: center;
+    margin-top: 15px;
+}
