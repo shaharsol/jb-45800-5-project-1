@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+
+    /* פתרון לשגיאות האדומות */
+    "moduleResolution": "bundler",
+    
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    
+
+    /* תאימות לספריות חיצוניות */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* בדיקות איכות */
+    "strict": true,
+    "noImplicitAny": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
+}
