@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Expense Tracker - Home</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="App.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Expense Tracker</h1>
+</header>
+
+<nav>
+    <a href="Home.html">Home</a>
+    <a href="Fillter.html">Filter</a>
+    <a href="Graph.html">Charts</a>
+    <a href="AboutUs.html">About</a>
+</nav>
+
+<main>
+
+<h2>Manage Expenses</h2>
+
+<div class="card">
+<form id="expenseForm">
+
+    <input type="hidden" id="editIndex">
+
+    <div>
+        <label>Expense *</label>
+        <input type="text" id="title" required>
+    </div>
+
+    <div>
+        <label>Amount (0 - 100000) *</label>
+        <input type="number" id="amount" min="0" max="100000" required>
+    </div>
+
+    <div>
+        <label>Date *</label>
+        <input type="date" id="date" required>
+    </div>
+
+    <div>
+        <label>Category *</label>
+        <select id="category" required>
+            <option value="">Select</option>
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Shopping</option>
+            <option>Other</option>
+        </select>
+    </div>
+
+    <div id="otherContainer" class="hidden">
+        <label>Describe Other *</label>
+        <textarea id="otherDescription"></textarea>
+    </div>
+
+    <div>
+        <button type="submit">Save Expense</button>
+    </div>
+
+</form>
+</div>
+
+<div class="card">
+<h3>All Expenses</h3>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Category</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="expenseTable"></tbody>
+</table>
+</div>
+
+</main>
+
+</body>
+</html>
