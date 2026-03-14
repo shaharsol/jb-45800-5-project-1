@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Expense Tracker - Filter</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="App.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Expense Tracker</h1>
+</header>
+
+<nav>
+    <a href="Home.html">Home</a>
+    <a href="Fillter.html">Filter</a>
+    <a href="Graph.html">Charts</a>
+    <a href="AboutUs.html">About</a>
+</nav>
+
+<main>
+
+<h2>Filter Expenses</h2>
+
+<div class="card">
+
+<div style="margin-bottom:20px;">
+
+    <label><strong>Filter Type</strong></label><br>
+    <select id="filterType" onchange="updateFilterInputs()">
+        <option value="">Select</option>
+        <option value="year">By Year</option>
+        <option value="month">By Month</option>
+        <option value="day">By Day</option>
+        <option value="amount">By Amount (greater than)</option>
+    </select>
+
+    <div id="yearInput" class="hidden">
+        <label>Enter Year</label>
+        <input type="number" id="yearValue" placeholder="2024">
+    </div>
+
+    <div id="monthInput" class="hidden">
+        <label>Enter Month and Year</label>
+        <input type="number" id="monthValue" placeholder="Month (1-12)">
+        <input type="number" id="monthYearValue" placeholder="Year (2024)">
+    </div>
+
+    <div id="dayInput" class="hidden">
+        <label>Select Date</label>
+        <input type="date" id="dayValue">
+    </div>
+
+    <div id="amountInput" class="hidden">
+        <label>Enter Amount</label>
+        <input type="number" id="amountValue">
+    </div>
+
+    <br>
+    <button onclick="applyFilter()">Apply Filter</button>
+
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody id="filteredTable"></tbody>
+</table>
+</div>
+</main>
+</body>
+</html>
