@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מנהל הוצאות | אודות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-logo">💰</div>
+  <span class="header-title">מנהל הוצאות</span>
+</header>
+
+<nav class="app-nav">
+  <a href="index.html">🏠 דף הבית</a>
+  <a href="filters.html">🔍 פילטרים</a>
+  <a href="charts.html">📊 גרפים ודוחות</a>
+  <a href="about.html" class="active">ℹ️ אודות</a>
+</nav>
+
+<main class="page">
+
+  <h1 class="page-title">אודות המערכת</h1>
+  <p class="page-subtitle">מידע על הפלטפורמה ועל המפתח</p>
+
+  <div class="about-grid">
+
+    <div class="card">
+      <div class="card-title">🖥️ יכולות המערכת</div>
+      <div class="feature-item">
+        <div class="fi-icon">➕</div>
+        <div class="fi-text">
+          <h4>ניהול הוצאות</h4>
+          <p>הוספה, עדכון ומחיקה של הוצאות עם ולידציה מלאה על כל שדה</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="fi-icon">🔍</div>
+        <div class="fi-text">
+          <h4>סינון מתקדם</h4>
+          <p>סינון לפי שנה, חודש, יום וגובה סכום מקסימלי בזמן אמת</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="fi-icon">📊</div>
+        <div class="fi-text">
+          <h4>גרפים אינטראקטיביים</h4>
+          <p>תרשים עוגה לפי קטגוריות וגרף עמודות לפי חודשים</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="fi-icon">📄</div>
+        <div class="fi-text">
+          <h4>ייצוא דוחות</h4>
+          <p>ייצוא נתונים לקבצי CSV ו-PDF מעוצבים</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="fi-icon">💾</div>
+        <div class="fi-text">
+          <h4>שמירה אוטומטית</h4>
+          <p>כל הנתונים נשמרים ב-LocalStorage ולא יאבדו בין ביקורים</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">👨‍💻 על המפתח</div>
+      <div class="profile-center">
+        <img
+          src="assets/profile.jpg"
+          alt="תמונת פרופיל"
+          class="profile-img"
+          onerror="this.src='5433.png';"
+        />
+        <div class="profile-name">מאור ספטי</div>
+        <div class="profile-role">
+          גיל: 30 &nbsp;·&nbsp; בית שמש<br />
+          HTML · CSS · JavaScript · TypeScript
+        </div>
+        <p style="font-size:.82rem;color:var(--text-secondary);line-height:1.75;max-width:300px;margin-top:4px;">
+        <p>
+          מערכת לניהול הוצאות אישיות עם סטטיסטיקות, פילטרים, גרפים וייצוא דוחות. 
+          המערכת נבנתה ב-JavaScript, TypeScript, HTML ו-CSS, ומאפשרת למשתמשים לעקוב אחר הוצאותיהם בצורה נוחה ויעילה.
+          המערכת כוללת אפשרויות סינון מתקדמות להצגת נתונים מותאמים אישית, 
+          וגרפים אינטראקטיביים להצגת מגמות והוצאות לאורך זמן.
+         בנוסף, ניתן לייצא דוחות בפורמטים שונים לשימוש חיצוני.
+         המערכת תומכת במחשב ומובייל, ומציעה ממשק משתמש ידידותי ונגיש לכל סוגי המשתמשים.
+        </p>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>

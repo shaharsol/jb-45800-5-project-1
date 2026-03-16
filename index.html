@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מנהל הוצאות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-logo">💰</div>
+  <span class="header-title">מנהל הוצאות</span>
+</header>
+
+<nav class="app-nav">
+  <a href="index.html" class="active">🏠 דף הבית</a>
+  <a href="filters.html">🔍 פילטרים</a>
+  <a href="charts.html">📊 גרפים ודוחות</a>
+  <a href="about.html">ℹ️ אודות</a>
+</nav>
+
+<main class="page">
+
+  <h1 class="page-title">ניהול הוצאות</h1>
+  <p class="page-subtitle">הוסף, עדכן ומחק הוצאות — הנתונים נשמרים אוטומטית בדפדפן</p>
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-icon-wrap si-purple">💳</div>
+      <div>
+        <div class="stat-label">סה"כ הוצאות</div>
+        <div class="stat-value" id="totalExpenses">₪0</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon-wrap si-green">🧾</div>
+      <div>
+        <div class="stat-label">מספר הוצאות</div>
+        <div class="stat-value" id="countExpenses">0</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon-wrap si-amber">📈</div>
+      <div>
+        <div class="stat-label">הוצאה גבוהה ביותר</div>
+        <div class="stat-value" id="maxExpense">₪0</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form -->
+  <div class="card">
+    <div class="card-title">✏️ <span id="formTitle">הוספת הוצאה חדשה</span></div>
+
+    <div id="errorBox" class="error-box"></div>
+
+    <form id="expenseForm" novalidate>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>קטגוריה <span class="required">*</span></label>
+          <select id="category" required>
+            <option value="">בחר קטגוריה...</option>
+            <option value="מזון">🍔 מזון</option>
+            <option value="דלק">⛽ דלק</option>
+            <option value="פנאי">🎮 פנאי</option>
+            <option value="רשויות">🏛️ רשויות</option>
+            <option value="בריאות">💊 בריאות</option>
+            <option value="ביגוד">👕 ביגוד</option>
+            <option value="אחר">📦 אחר</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>תיאור</label>
+          <input type="text" id="description" placeholder="תיאור קצר..." maxlength="100" />
+        </div>
+
+        <div class="form-group">
+          <label>סכום ₪ <span class="required">*</span></label>
+          <input type="number" id="amount" placeholder="0.00" min="1" max="100000" step="0.01" required />
+        </div>
+
+        <div class="form-group">
+          <label>תאריך <span class="required">*</span></label>
+          <input type="date" id="date" required />
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" id="submitBtn" class="btn btn-primary">➕ הוסף הוצאה</button>
+        <button type="button" id="cancelBtn" class="btn btn-ghost" style="display:none;">✕ ביטול עריכה</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Table -->
+  <div class="card">
+    <div class="card-title">📋 רשימת הוצאות</div>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>קטגוריה</th>
+            <th>תיאור</th>
+            <th>סכום</th>
+            <th>תאריך</th>
+            <th>פעולות</th>
+          </tr>
+        </thead>
+        <tbody id="expensesBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
