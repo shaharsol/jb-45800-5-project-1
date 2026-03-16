@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מנהל הוצאות | פילטרים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-logo">💰</div>
+  <span class="header-title">מנהל הוצאות</span>
+</header>
+
+<nav class="app-nav">
+  <a href="index.html">🏠 דף הבית</a>
+  <a href="filters.html" class="active">🔍 פילטרים</a>
+  <a href="charts.html">📊 גרפים ודוחות</a>
+  <a href="about.html">ℹ️ אודות</a>
+</nav>
+
+<main class="page">
+
+  <h1 class="page-title">סינון הוצאות</h1>
+  <p class="page-subtitle">צפה בהוצאות לפי תקופת זמן, יום ספציפי, או גובה סכום</p>
+
+  <div class="card">
+    <div class="card-title">🔍 אפשרויות סינון</div>
+    <div class="filters-grid">
+      <div class="form-group">
+        <label>שנה</label>
+        <select id="year"><option value="">כל השנים</option></select>
+      </div>
+      <div class="form-group">
+        <label>חודש</label>
+        <select id="month">
+          <option value="">כל החודשים</option>
+          <option value="1">ינואר</option>
+          <option value="2">פברואר</option>
+          <option value="3">מרץ</option>
+          <option value="4">אפריל</option>
+          <option value="5">מאי</option>
+          <option value="6">יוני</option>
+          <option value="7">יולי</option>
+          <option value="8">אוגוסט</option>
+          <option value="9">ספטמבר</option>
+          <option value="10">אוקטובר</option>
+          <option value="11">נובמבר</option>
+          <option value="12">דצמבר</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>יום</label>
+        <select id="day">
+          <option value="">כל הימים</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+          <option>9</option><option>10</option><option>11</option><option>12</option>
+          <option>13</option><option>14</option><option>15</option><option>16</option>
+          <option>17</option><option>18</option><option>19</option><option>20</option>
+          <option>21</option><option>22</option><option>23</option><option>24</option>
+          <option>25</option><option>26</option><option>27</option><option>28</option>
+          <option>29</option><option>30</option><option>31</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>סכום מקסימלי ₪</label>
+        <input type="number" id="maxAmount" placeholder="ללא הגבלה" min="0" />
+      </div>
+    </div>
+  </div>
+
+  <div class="result-bar">📊 <span id="resultCount">טוען...</span></div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>קטגוריה</th>
+          <th>תיאור</th>
+          <th>סכום</th>
+          <th>תאריך</th>
+        </tr>
+      </thead>
+      <tbody id="filterBody"></tbody>
+    </table>
+  </div>
+
+</main>
+
+<script type="module" src="js/filters.js"></script>
+</body>
+</html>

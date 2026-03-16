@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מנהל הוצאות | גרפים ודוחות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-logo">💰</div>
+  <span class="header-title">מנהל הוצאות</span>
+</header>
+
+<nav class="app-nav">
+  <a href="index.html">🏠 דף הבית</a>
+  <a href="filters.html">🔍 פילטרים</a>
+  <a href="charts.html" class="active">📊 גרפים ודוחות</a>
+  <a href="about.html">ℹ️ אודות</a>
+</nav>
+
+<main class="page">
+
+  <h1 class="page-title">גרפים ודוחות</h1>
+  <p class="page-subtitle">ניתוח חזותי מלא של ההוצאות שלך</p>
+
+  <div class="charts-grid">
+    <div class="card">
+      <div class="card-title">🥧 הוצאות לפי קטגוריה</div>
+      <canvas id="categoryChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">📊 הוצאות לפי חודש</div>
+      <canvas id="monthChart"></canvas>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📄 ייצוא דוחות</div>
+    <p class="export-desc">הורד את כל נתוני ההוצאות שלך בפורמט המועדף עליך</p>
+    <div class="export-row">
+      <button class="btn-csv" onclick="exportCSV()">📥 ייצוא CSV</button>
+      <button class="btn-pdf" onclick="exportPDF()">📄 ייצוא PDF</button>
+    </div>
+  </div>
+
+</main>
+
+<script type="module" src="js/charts.js"></script>
+</body>
+</html>
